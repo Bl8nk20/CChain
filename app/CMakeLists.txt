@@ -5,7 +5,7 @@ add_executable(${EXECUTABLE_NAME} ${APP_SOURCE})
 target_link_libraries(
     ${EXECUTABLE_NAME}
     PRIVATE
-    blockchain
+    BlockchainLib
 )
 
 
